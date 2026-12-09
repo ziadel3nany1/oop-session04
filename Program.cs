@@ -29,6 +29,11 @@
             // when different or unrelated classes need to share the same behavior without sharing a common parent class.
             #endregion
 
+            #region Question 2 (c)
+            // c.Can a class inherit from multiple abstract classes? Can it implement multiple interfaces?
+            // a class can inherit from only one class, but it can implement multiple interfaces
+            #endregion
+
             #endregion
         }
     }
