@@ -24,6 +24,11 @@
             //Interface: A contract that defines what a class must implement.A class can implement multiple interfaces.
             #endregion
 
+            #region Question 2 (b)
+            // b.When would you choose an Interface instead of an Abstract Class?
+            // when different or unrelated classes need to share the same behavior without sharing a common parent class.
+            #endregion
+
             #endregion
         }
     }
