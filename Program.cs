@@ -9,6 +9,11 @@
             // a.What is Abstraction in Object-Oriented Programming?
             // Abstraction means hiding unnecessary implementation details and showing only the essential features of an object
             #endregion
+
+            #region Question 1 (b)
+            // b.Why is abstraction considered one of the four pillars of OOP?
+            // because it makes programs simpler, easier to understand, and easier to maintain.
+            #endregion
             #endregion
         }
     }
