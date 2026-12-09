@@ -35,6 +35,50 @@
             #endregion
 
             #endregion
+
+            #region Practical Question
+
+            StandardShipment standard = new StandardShipment("STD111", "Laptop", 25, 50, "Cairo", "Abbas", 11);
+            ExpressShipment express = new ExpressShipment("STD222", "Computer", 43, 100, "Giza", "El Doky", 22, 50);
+            InternationalShipment international = new InternationalShipment("STD333", "T.V", 30, 120, "London", "Chelsea", 33, "U.K", 200);
+            DeliveryCenter center = new DeliveryCenter(20);
+
+            center.Name = "Cairo";
+            center.AddShipment(standard);
+            center.AddShipment(express);
+            center.AddShipment(international);
+
+            center.PrintShipments();
+
+            Console.WriteLine("\n==========================================");
+            Console.WriteLine("Tracking Status : \n");
+            center.PrintTrackingStatuses();
+
+
+            Console.WriteLine("\n==========================================");
+            Console.WriteLine("Insurance : \n");
+
+            IInsurable[] insurances ={standard, express, international};
+            string[] names = {"Standard Shipment","Express Shipment", "International Shipment"};
+
+            for (int i = 0; i < insurances.Length; i++)
+            {
+                Console.WriteLine($"{names[i]} Insurance : " + $"{insurances[i].CalculateInsurance():F2} EGP");
+            }
+
+            DeliveryReport report = new DeliveryReport();
+            ITrackable[] trackables = { standard, express, international };
+            foreach (ITrackable trackable in trackables)
+            {
+                report.PrintShipment(trackable);
+            }
+            Console.WriteLine("\nIInsurable Array\n");
+
+            foreach (IInsurable shipment in insurances)
+            {
+                report.PrintInsurance(shipment);
+            }
+            #endregion
         }
     }
 }
