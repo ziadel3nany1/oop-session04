@@ -14,6 +14,16 @@
             // b.Why is abstraction considered one of the four pillars of OOP?
             // because it makes programs simpler, easier to understand, and easier to maintain.
             #endregion
+
+            #region Question 2 (a)
+            // a.What is the difference between an Abstract Class and an Interface?
+
+            // Abstract Class: A class that can contain both abstract and implemented methods, fields, and constructors.
+            // A class can inherit only one abstract class.
+
+            //Interface: A contract that defines what a class must implement.A class can implement multiple interfaces.
+            #endregion
+
             #endregion
         }
     }
